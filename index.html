@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Renovation Project Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Home Renovation Project Tracker</h1>
+    </header>
+
+    <main>
+        <section id="task-form">
+            <h2>Add New Task</h2>
+            <input type="text" id="taskName" placeholder="Enter task name">
+            <input type="text" id="roomName" placeholder="Enter room (e.g., Kitchen)">
+            <input type="number" id="cost" placeholder="Estimated cost (₹)">
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+
+        <section id="task-list">
+            <h2>Task List</h2>
+            <ul id="tasks"></ul>
+        </section>
+
+        <section id="summary">
+            <h2>Project Summary</h2>
+            <p>Total Tasks: <span id="totalTasks">0</span></p>
+            <p>Completed Tasks: <span id="completedTasks">0</span></p>
+            <p>Total Estimated Cost: ₹<span id="totalCost">0</span></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
